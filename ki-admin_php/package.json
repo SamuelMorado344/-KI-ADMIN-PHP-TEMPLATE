@@ -1,0 +1,10 @@
+{
+  "name": "ki-admin-php",
+  "version": "1.0.0",
+  "devDependencies": {
+    "sass": "^1.80.5"
+  },
+  "scripts": {
+    "scss": "sass --watch assets/scss:assets/css"
+  }
+}
